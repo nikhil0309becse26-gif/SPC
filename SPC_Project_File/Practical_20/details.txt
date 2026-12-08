@@ -1,0 +1,19 @@
+Experiment No. 20.
+
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+
+1) Functions divide a program into reusable parts: function declaration (prototype), definition and call. factorial() returns n! using a loop, checkPrime() returns 1 or 0, and swap() uses pointers (call by reference) so that the change is visible in main().
+
+2) Call by value would not change the original variables.
+
+Application: Breaking a program into reusable functions and using pointers for call by reference.
+
+Compilation and Execution:
+Step 1: Save the program as exp20.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp20.c -o exp20
+Step 4: Run the program:
+.\exp20.exe

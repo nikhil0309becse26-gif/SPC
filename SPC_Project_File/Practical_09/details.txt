@@ -1,0 +1,23 @@
+Experiment No. 9.
+
+Aim: Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + 1/2 at^2, (iii) T = 2a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+Concept Used:
+
+1) Translating mathematical formulae into C expressions using arithmetic operators and float variables.
+
+2) The math.h library provides sqrt() for square roots.
+
+3) Operator precedence and brackets are used to write expressions correctly, and 1/2 is written as 0.5 to avoid integer division.
+
+4) Compile with -lm on GCC.
+
+Application: Solving physics and geometry formulae using a program.
+
+Compilation and Execution:
+Step 1: Save the program as exp09.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp09.c -o exp09 -lm
+Step 4: Run the program:
+.\exp09.exe

@@ -1,0 +1,19 @@
+Experiment No. 28.
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+
+1) A complex number a + bi has a real part and an imaginary part, which are stored as members of a structure.
+
+2) To add two complex numbers the real parts are added together and the imaginary parts are added together: (a + bi) + (c + di) = (a + c) + (b + d)i.
+
+Application: Representing and adding complex numbers in engineering problems.
+
+Compilation and Execution:
+Step 1: Save the program as exp28.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp28.c -o exp28
+Step 4: Run the program:
+.\exp28.exe

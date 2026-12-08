@@ -1,0 +1,25 @@
+Experiment No. 21.
+
+Aim: Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+
+1) Storage classes decide the scope, lifetime and default value of a variable.
+
+2) auto: default for local variables, destroyed when the block ends.
+
+3) static: local variable keeps its value between function calls.
+
+4) register: requests storage in a CPU register for fast access (address cannot be taken).
+
+5) extern: declares a global variable that is defined elsewhere, so it can be used across files/functions.
+
+Application: Controlling the lifetime, scope and visibility of variables.
+
+Compilation and Execution:
+Step 1: Save the program as exp21.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp21.c -o exp21
+Step 4: Run the program:
+.\exp21.exe

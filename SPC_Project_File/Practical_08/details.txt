@@ -1,0 +1,21 @@
+Experiment No. 8.
+
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+
+1) The ternary (conditional) operator "condition ? value1 : value2" is a short form of if-else.
+
+2) Nested ternary operators can find the largest of three numbers.
+
+3) Type casting converts a value from one data type to another using (type) value, e.g. int to float, float to int (fractional part lost) and char to int (ASCII value).
+
+Application: Quick one-line decision making and safe conversion between data types.
+
+Compilation and Execution:
+Step 1: Save the program as exp08.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp08.c -o exp08
+Step 4: Run the program:
+.\exp08.exe

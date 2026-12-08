@@ -1,0 +1,21 @@
+Experiment No. 16.
+
+Aim: Write a program to print the following patterns: (a) left-aligned triangle of stars and (b) right-aligned triangle of stars, each of 6 rows.
+
+Concept Used:
+
+1) Pattern printing with nested loops.
+
+2) The outer loop controls the rows and the inner loop controls the stars printed in each row.
+
+3) For the right-aligned pattern one more inner loop prints the leading spaces (6 - row) before the stars.
+
+Application: Printing patterns and layouts using nested loops.
+
+Compilation and Execution:
+Step 1: Save the program as exp16.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp16.c -o exp16
+Step 4: Run the program:
+.\exp16.exe

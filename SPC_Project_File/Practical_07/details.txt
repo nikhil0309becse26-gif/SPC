@@ -1,0 +1,17 @@
+Experiment No. 7.
+
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+
+1) Operators in C: arithmetic (+ - * / %), relational (== != > < >= <=) which give 1 (true) or 0 (false), logical (&& || !), assignment (= += -= *= /= %=), increment/decrement (++ --, prefix and postfix) and bitwise (& | ^ ~ << >>) which work on individual bits of integers.
+
+Application: Performing calculations, comparisons, conditions and bit-level operations.
+
+Compilation and Execution:
+Step 1: Save the program as exp07.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp07.c -o exp07
+Step 4: Run the program:
+.\exp07.exe

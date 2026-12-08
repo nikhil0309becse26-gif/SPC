@@ -1,0 +1,19 @@
+Experiment No. 23.
+
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+
+1) To find duplicates every element is compared with the elements after it using nested loops.
+
+2) A visited[] array marks elements that are already counted so that each duplicate value is printed only once along with the number of times it occurs.
+
+Application: Duplicate detection in data cleaning.
+
+Compilation and Execution:
+Step 1: Save the program as exp23.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp23.c -o exp23
+Step 4: Run the program:
+.\exp23.exe

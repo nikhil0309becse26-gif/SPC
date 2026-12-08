@@ -1,0 +1,21 @@
+Experiment No. 13.
+
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+
+1) Repeated division by 10 removes the last digit of a number, and the remainder (num % 10) gives that digit.
+
+2) Counting the iterations gives the number of digits, and building rev = rev * 10 + digit gives the reverse of the number.
+
+3) A while loop is used for this.
+
+Application: Digit analysis used in palindrome and checksum programs.
+
+Compilation and Execution:
+Step 1: Save the program as exp13.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp13.c -o exp13
+Step 4: Run the program:
+.\exp13.exe

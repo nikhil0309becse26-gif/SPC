@@ -1,0 +1,19 @@
+Experiment No. 29.
+
+Aim: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+
+1) An array of structures (emp[5]) stores the records of five employees, and each structure contains an array as a member (salary[3], the salary of three months) which is an array within a structure.
+
+2) Members are accessed as emp[i].salary[j]. The total salary of each employee is calculated using a loop.
+
+Application: Maintaining employee records with nested data.
+
+Compilation and Execution:
+Step 1: Save the program as exp29.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp29.c -o exp29
+Step 4: Run the program:
+.\exp29.exe

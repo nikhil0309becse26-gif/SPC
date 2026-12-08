@@ -1,0 +1,21 @@
+Experiment No. 15.
+
+Aim: Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant, (ii) To check whether a number is positive, negative or zero.
+
+Concept Used:
+
+1) The switch statement compares one expression with many case labels.
+
+2) Several cases can share one block (case 'a': case 'e': ...) to group the vowels, and default handles everything else.
+
+3) To use switch on a number sign, the relational expression (num > 0) is used, which gives 1 or 0.
+
+Application: Menu-driven choices and classification of characters and numbers.
+
+Compilation and Execution:
+Step 1: Save the program as exp15.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp15.c -o exp15
+Step 4: Run the program:
+.\exp15.exe

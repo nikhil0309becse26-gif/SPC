@@ -1,0 +1,19 @@
+Experiment No. 19.
+
+Aim: Write program to display prime numbers between intervals using function.
+
+Concept Used:
+
+1) A user-defined function isPrime() returns 1 if a number is prime and 0 otherwise.
+
+2) A number is prime if it has no divisor from 2 to its square root. main() calls the function in a loop for every number in the given interval.
+
+Application: Reusing one function inside a loop to find primes in a range.
+
+Compilation and Execution:
+Step 1: Save the program as exp19.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp19.c -o exp19
+Step 4: Run the program:
+.\exp19.exe

@@ -1,0 +1,19 @@
+Experiment No. 30.
+
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+
+1) A string is a character array ending with the null character '\0'. The string.h library provides strlen() (length), strcat() (concatenate), strcpy() (copy) and strcmp() (compare, returns 0 if equal, negative or positive otherwise). strrev() is not part of standard C, so a user-defined function is written for it.
+
+2) A do-while loop with switch-case makes the program menu driven.
+
+Application: Text processing with string library functions in a menu-driven program.
+
+Compilation and Execution:
+Step 1: Save the program as exp30.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp30.c -o exp30
+Step 4: Run the program:
+.\exp30.exe

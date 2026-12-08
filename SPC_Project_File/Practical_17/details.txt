@@ -1,0 +1,19 @@
+Experiment No. 17.
+
+Aim: Write the program to print the following pattern: a 6 x 6 pattern where row i contains the multiples of i (1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+Concept Used:
+
+1) Nested for loops: the outer loop (i) selects the row and the inner loop (j) selects the column.
+
+2) Each element is the product i * j. printf with a width (%-4d) keeps the columns aligned.
+
+Application: Generating tables and grid-like output.
+
+Compilation and Execution:
+Step 1: Save the program as exp17.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp17.c -o exp17
+Step 4: Run the program:
+.\exp17.exe

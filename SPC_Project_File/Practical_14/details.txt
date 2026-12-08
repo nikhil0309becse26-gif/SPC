@@ -1,0 +1,19 @@
+Experiment No. 14.
+
+Aim: Implement a program to generate the Fibonacci series.
+
+Concept Used:
+
+1) The Fibonacci series starts with 0 and 1 and every next term is the sum of the previous two terms (0, 1, 1, 2, 3, 5, 8, ...).
+
+2) It is generated using a loop with three variables: the first term, the second term and the next term.
+
+Application: Series generation used in algorithms and mathematical modelling.
+
+Compilation and Execution:
+Step 1: Save the program as exp14.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp14.c -o exp14
+Step 4: Run the program:
+.\exp14.exe

@@ -1,0 +1,17 @@
+Experiment No. 24.
+
+Aim: Create a program to multiply two matrices using multi-dimensional arrays.
+
+Concept Used:
+
+1) Two matrices A (r1 x c1) and B (r2 x c2) can be multiplied only if c1 = r2. The result matrix has r1 rows and c2 columns, and each element is C[i][j] = sum of A[i][k] * B[k][j] for k = 0 to c1 - 1. Three nested loops are used.
+
+Application: Matrix operations in graphics, science and engineering.
+
+Compilation and Execution:
+Step 1: Save the program as exp24.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp24.c -o exp24
+Step 4: Run the program:
+.\exp24.exe

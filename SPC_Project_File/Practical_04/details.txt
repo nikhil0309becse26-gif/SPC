@@ -1,0 +1,23 @@
+Experiment No. 4.
+
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+
+1) Input and output in C using scanf() and printf().
+
+2) Format specifiers: %s for string, %d for int, %f for float.
+
+3) The scanf() format " %[^\n]" reads a name with spaces.
+
+4) Output is formatted using width and precision (e.g., %-15s, %6.2f) and the total and percentage are calculated from the marks.
+
+Application: Taking input from users and presenting records such as a report card.
+
+Compilation and Execution:
+Step 1: Save the program as exp04.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp04.c -o exp04
+Step 4: Run the program:
+.\exp04.exe

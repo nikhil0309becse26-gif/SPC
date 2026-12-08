@@ -1,0 +1,19 @@
+Experiment No. 25.
+
+Aim: Use array concept to find transpose of a matrix.
+
+Concept Used:
+
+1) The transpose of a matrix is obtained by interchanging its rows and columns.
+
+2) If A is an r x c matrix then its transpose T is a c x r matrix where T[j][i] = A[i][j]. A 2D array and nested loops are used.
+
+Application: Transposing data tables and matrices.
+
+Compilation and Execution:
+Step 1: Save the program as exp25.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp25.c -o exp25
+Step 4: Run the program:
+.\exp25.exe

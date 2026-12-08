@@ -1,0 +1,21 @@
+Experiment No. 26.
+
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+
+1) A structure groups variables of different types under one name using the struct keyword.
+
+2) Members are accessed with the dot (.) operator.
+
+3) An array of structures stores the records of many students, and a loop is used to read and display them.
+
+Application: Storing records of many students using structures.
+
+Compilation and Execution:
+Step 1: Save the program as exp26.c in VS Code.
+Step 2: Open the integrated terminal.
+Step 3: Compile the program:
+gcc exp26.c -o exp26
+Step 4: Run the program:
+.\exp26.exe
